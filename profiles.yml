@@ -1,0 +1,12 @@
+default:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      threads: 16
+      database: python-gcp-pipeline
+      schema: taxi_trips
+      method: service-account
+      keyfile: C:\Users\czaira gomez\Downloads\data-engineering\test_etl\python-gcp-pipeline-6fbc69a12f9e.json
+      location: asia-southeast1
+      dataproc_batch: null
